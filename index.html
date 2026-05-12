@@ -3,25 +3,76 @@
 <head>  
     <title>About Yoonnjin Kim</title>
     <meta charset="UTF-8">
+     <style>
+          body {
+            background-color: rgb(253, 252, 164);
+            margin: 0;
+            padding: 20px;
+        }
+         /* 부모 박스: 요소들을 감싸는 공간 */
+        .parent {
+            width: 100%;
+            text-align: center; /* 1. 안에 있는 요소들을 기본적으로 중앙 정렬 */
+        }
+        .left-item {
+            float: left;
+            width: 2000px;
+            height: 200px;
+            background-color: rgb(253, 252, 164); /* 확인용 색상 */
+             display: flex;
+            align-items: center; 
+            justify-content: center;
+        }
+         /* 2. 중앙에 배치할 요소 */
+        .center-item {
+            display: inline-block; /* 가로로 나열되면서 중앙 정렬 가능하게 함 */
+            width: 500px;
+            height: 500px;
+            background-color: rgb(255, 255, 255); /* 확인용 연두색 */
+            font-size: 24px;
+            
+    }
+        .right-item {
+            float: right;
+            width: 1500px;
+            height: 500px;
+            background-color: rgb(255, 171, 227); /* 확인용 색상 */
+        }
+         .left-item img, .right-item img, .center-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* 사진이 비율에 맞춰 꽉 차게 */
+    }
+        /* float를 썼을 때 아래 박스가 겹치지 않게 해주는 필수 코드 */
+        .parent::after {
+            content: "";
+            display: block;
+            clear: both;
+        }
+    </style>
 </head>
 
 <body>
+
+     <div class="parent">
+         <div class="left-item">
+     
     <h1><a href="index.html">Who is she?</a></h1>
     <ol>
-        <li><a href="1.html">Simple Introduction</a></li>
+        <li><a href="1.html">Introduction about ME</a></li>
         <li><a href="2.html">Career</a></li>
         <li><a href="3.html">My goal</a></li>
     </ol>
+    </div>
 
-    <h2>Introduction about ME </h2>
-
-    <img src="myphoto.jpg" width="300">
-    <p>Name : <strong>Yoonjin KIM, 김윤진</strong><br>
-    Age : <strong>20</strong><br>
-    Email : <strong><u>a01046012603@gmail.com</u></strong></p>
-
-    I'm a student of Information system at <strong>BYU provo</strong>.<br>
-    My favorite band is <a href="https://www.youtube.com/watch?v=AHy7z1ABnZE&list=RDAHy7z1ABnZE&start_radio=1" target="_blank" title="Welcome to the show video">Day6</a>.<br>
-    My favorite song is <a href="https://www.youtube.com/watch?v=QyvREl7epGY&list=RDQyvREl7epGY&start_radio=1" target="_blamk" title="daisies">daisies</a>.  
+    <div class="center-item">
+    <o2>
+        <img src="main_photo.jpg" width="300">
+    </o2>
+    </div>
+    <br>
+    <h1><strong>Yoonjin Kim</strong></h1>
+    <h2><strong>ෆMy first webpageෆ</strong></h2>
+    </div>
 </body>
 </html>
